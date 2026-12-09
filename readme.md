@@ -22,3 +22,5 @@ step 1. intailize your repository
 step 2. Added stage
 
 step 3. commit stage - checkpoint create karti hai code ka
+
+to check privious commit -in terminal  - git log --oneline || git log
